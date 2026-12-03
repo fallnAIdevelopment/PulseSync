@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PulseSync</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_sessions">Sessions</string>
+    <string name="sensor_ble_title">BLE Heart Rate</string>
+    <string name="sensor_disconnected">No sensor linked</string>
+    <string name="sensor_scanning">Scanning for 0x180D monitors…</string>
+    <string name="capture_title">Audio Capture</string>
+    <string name="capture_inactive">Idle — Arm MediaProjection</string>
+    <string name="capture_active">Capturing internal audio</string>
+    <string name="capture_blocked_warning">Silent buffer detected — source app may block audio capture or playback is paused</string>
+    <string name="notification_channel_name">Bio-Acoustic Capture</string>
+    <string name="notification_channel_desc">Keeps internal audio playback capture and BLE heart rate sync running during sessions</string>
+    <string name="action_stop_session">Stop</string>
+    <string name="empty_sessions_title">No recorded sessions yet</string>
+    <string name="empty_sessions_subtitle">Connect a Bluetooth LE heart rate strap, arm audio capture for Pandora or YouTube, and record your first bio-acoustic session.</string>
+</resources>

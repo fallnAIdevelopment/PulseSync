@@ -1,0 +1,6 @@
+{
+  "name": "PulseSync",
+  "description": "Bio-acoustic research player capturing external app audio alongside Bluetooth LE heart rate variability telemetry with real-time visualization and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
